@@ -1,0 +1,40 @@
+// ============================================
+// FICHIER PRINCIPAL SASS
+// ============================================
+// Ordre d'import important : utils → base → layout → components
+
+// 1. UTILS - Variables, mixins, functions
+@import 'utils/variables';
+@import 'utils/mixins';
+@import 'utils/functions';
+
+// 2. BASE - Styles de base
+@import 'base/reset';
+@import 'base/typography';
+
+// 3. LAYOUT - Structure générale
+@import 'layout/header';
+@import 'layout/footer';
+@import 'layout/main';
+
+// 4. COMPONENTS - Composants réutilisables
+@import 'components/hero';
+@import 'components/suggestions';
+// @import 'components/buttons';
+// @import 'components/cards';
+
+// ============================================
+// STYLES ADDITIONNELS GLOBAUX
+// ============================================
+
+body {
+  font-family: $font-family-base;
+  font-size: $font-size-base;
+  line-height: $line-height-base;
+  color: $text-color;
+  background-color: $bg-color;
+}
+
+html {
+  scroll-behavior: smooth;
+}

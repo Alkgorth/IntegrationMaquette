@@ -1,0 +1,36 @@
+// ============================================
+// FUNCTIONS SASS
+// ============================================
+
+// ---- CONVERSIONS ----
+@function rem($px) {
+  @return ($px / $font-size-base) * 1rem;
+}
+
+
+@function em($px, $base: $font-size-base) {
+  @return ($px / $base) * 1em;
+}
+
+// ---- COULEURS ----
+@function lighten-color($color, $percent) {
+  @return lighten($color, $percent);
+}
+
+@function darken-color($color, $percent) {
+  @return darken($color, $percent);
+}
+
+@function rgba-color($color, $alpha) {
+  @return rgba($color, $alpha);
+}
+
+// ---- ESPACEMENTS ----
+@function spacing($multiplier: 1) {
+  @return $spacing-md * $multiplier;
+}
+
+// ---- CALCULS ----
+@function aspect-ratio($width, $height) {
+  @return ($height / $width) * 100%;
+}

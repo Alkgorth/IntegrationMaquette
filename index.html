@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page - Intégration Maquette Figma</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="navbar__logo">
+          <img src="assets/images/logo.png" alt="Logo" />
+        </div>
+
+        <ul class="navbar__menu">
+          <li><a href="#accueil" class="navbar__link">Accueil</a></li>
+          <li><a href="#apropos" class="navbar__link">À propos</a></li>
+          <li><a href="#contact" class="navbar__link">Contact</a></li>
+          <li>
+            <a href="#signup" class="navbar__link navbar__link--signup"
+              >Sign Up</a
+            >
+          </li>
+          <li><a href="#signin" class="navbar__link-button">Sign in</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Section 1 : Hero / Bannière -->
+      <section class="hero">
+        <div class="hero__content">
+          <h1 class="hero__title">
+            VIVEZ L'AVENTURE <br />
+            DE VOTRE <span class="yellow">VIE</span>
+          </h1>
+          <p class="hero__subtitle">
+            Des destinations uniques, des expériences inoubliables et des
+            souvenirs qui durent pour toujours.
+          </p>
+          <div class="bouton__decouverte">
+            <a href="#signup" class="hero__button">Découvrir nos voyages</a>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 640 640"
+              class="hero__icon"
+            >
+              <path
+                d="M320 576C461.4 576 576 461.4 576 320C576 178.6 461.4 64 320 64C178.6 64 64 178.6 64 320C64 461.4 178.6 576 320 576zM361 417C351.6 426.4 336.4 426.4 327.1 417C317.8 407.6 317.7 392.4 327.1 383.1L366.1 344.1L216 344.1C202.7 344.1 192 333.4 192 320.1C192 306.8 202.7 296.1 216 296.1L366.1 296.1L327.1 257.1C317.7 247.7 317.7 232.5 327.1 223.2C336.5 213.9 351.7 213.8 361 223.2L441 303.2C450.4 312.6 450.4 327.8 441 337.1L361 417.1z"
+              />
+            </svg>
+          </div>
+          <div class="icons__infos">
+            <div class="icon__info">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                <path
+                  d="M320 64C324.6 64 329.2 65 333.4 66.9L521.8 146.8C543.8 156.1 560.2 177.8 560.1 204C559.6 303.2 518.8 484.7 346.5 567.2C329.8 575.2 310.4 575.2 293.7 567.2C121.3 484.7 80.6 303.2 80.1 204C80 177.8 96.4 156.1 118.4 146.8L306.7 66.9C310.9 65 315.4 64 320 64zM320 130.8L320 508.9C458 442.1 495.1 294.1 496 205.5L320 130.9L320 130.9z"
+                />
+              </svg>
+              <p>Aventures<br />sécurisées</p>
+            </div>
+            <div class="icon__info">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                <path
+                  d="M576 112C576 100.9 570.3 90.6 560.8 84.8C551.3 79 539.6 78.4 529.7 83.4L413.5 141.5L234.1 81.6C226 78.9 217.3 79.5 209.7 83.3L81.7 147.3C70.8 152.8 64 163.9 64 176L64 528C64 539.1 69.7 549.4 79.2 555.2C88.7 561 100.4 561.6 110.3 556.6L226.4 498.5L399.7 556.3C395.4 549.9 391.2 543.2 387.1 536.4C376.1 518.1 365.2 497.1 357.1 474.6L255.9 440.9L255.9 156.4L383.9 199.1L383.9 298.4C414.9 262.6 460.9 240 511.9 240C534.5 240 556.1 244.4 575.9 252.5L576 112zM512 288C445.7 288 392 340.8 392 405.9C392 474.8 456.1 556.3 490.6 595.2C502.2 608.2 521.9 608.2 533.5 595.2C568 556.3 632.1 474.8 632.1 405.9C632.1 340.8 578.4 288 512.1 288zM472 408C472 385.9 489.9 368 512 368C534.1 368 552 385.9 552 408C552 430.1 534.1 448 512 448C489.9 448 472 430.1 472 408z"
+                />
+              </svg>
+              <p>Guides<br />expérimentés</p>
+            </div>
+            <div class="icon__info">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                <path
+                  d="M257.1 96C238.4 96 220.9 105.4 210.5 120.9L184.5 160L128 160C92.7 160 64 188.7 64 224L64 480C64 515.3 92.7 544 128 544L512 544C547.3 544 576 515.3 576 480L576 224C576 188.7 547.3 160 512 160L455.5 160L429.5 120.9C419.1 105.4 401.6 96 382.9 96L257.1 96zM250.4 147.6C251.9 145.4 254.4 144 257.1 144L382.8 144C385.5 144 388 145.3 389.5 147.6L422.7 197.4C427.2 204.1 434.6 208.1 442.7 208.1L512 208.1C520.8 208.1 528 215.3 528 224.1L528 480.1C528 488.9 520.8 496.1 512 496.1L128 496C119.2 496 112 488.8 112 480L112 224C112 215.2 119.2 208 128 208L197.3 208C205.3 208 212.8 204 217.3 197.3L250.5 147.5zM320 448C381.9 448 432 397.9 432 336C432 274.1 381.9 224 320 224C258.1 224 208 274.1 208 336C208 397.9 258.1 448 320 448zM256 336C256 300.7 284.7 272 320 272C355.3 272 384 300.7 384 336C384 371.3 355.3 400 320 400C284.7 400 256 371.3 256 336z"
+                />
+              </svg>
+              <p>Souvenirs<br />inoubliables</p>
+            </div>
+          </div>
+        </div>
+        <div class="hero__right">
+          <div class="image-container">
+            <div class="card">
+              <img src="assets/images/CityAdventure.png" alt="City Adventure" />
+              <p>
+                City <br />
+                Adventure
+              </p>
+            </div>
+            <div class="card card-center">
+              <img
+                src="assets/images/DesertExpedition.png"
+                alt="Desert Expedition"
+              />
+              <p>
+                Desert <br />
+                Expedition
+              </p>
+            </div>
+            <div class="card">
+              <img src="assets/images/OceanEscape.png" alt="Ocean Escape" />
+              <p>
+                Ocean <br />
+                Escape
+              </p>
+            </div>
+          </div>
+          <div class="actions">
+            <button class="hero__button">Réserver</button>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 640 640"
+              class="hero__icon play-icon"
+            >
+              <path
+                d="M64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320zM252.3 211.1C244.7 215.3 240 223.4 240 232L240 408C240 416.7 244.7 424.7 252.3 428.9C259.9 433.1 269.1 433 276.6 428.4L420.6 340.4C427.7 336 432.1 328.3 432.1 319.9C432.1 311.5 427.7 303.8 420.6 299.4L276.6 211.4C269.2 206.9 259.9 206.7 252.3 210.9z"
+              />
+            </svg>
+            <a href="#watch-video" class="link--watch">Watch Video</a>
+          </div>
+        </div>
+      </section class="suggestions">
+      <div >
+        <h2>TROUVEZ VOTRE PROCHAINE <span class="yellow">DESTINATION</span></h2>
+      </div>
+
+      <!-- Section 2 -->
+      <section></section>
+    </main>
+
+    <footer>
+      
+    </footer>
+  </body>
+</html>

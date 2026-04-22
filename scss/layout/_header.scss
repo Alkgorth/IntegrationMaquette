@@ -1,0 +1,108 @@
+// ============================================
+// HEADER & NAVBAR
+// ============================================
+
+header {
+  background-color: #000;
+  padding: 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  @include shadow('sm');
+}
+
+// ---- NAVBAR ----
+.navbar {
+  @include container;
+  @include flex-between;
+  padding: $spacing-md 0;
+  height: 70px;
+  align-items: center;
+
+  @include respond-to('md') {
+    padding: $spacing-lg 0;
+  }
+}
+
+// Logo
+.navbar__logo {
+  flex-shrink: 0;
+  
+  img {
+    height: 40px;
+    width: auto;
+  }
+}
+
+// Menu
+.navbar__menu {
+  @include flex-between;
+  gap: $spacing-xl;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  align-items: center;
+
+  @include respond-to('md') {
+    gap: $spacing-xxl;
+  }
+}
+
+// Lien de navigation standard
+.navbar__link {
+  color: #fff;
+  text-decoration: none;
+  @include transition(color);
+  font-weight: $font-weight-medium;
+  text-transform: uppercase;
+  font-size: $font-size-small;
+  letter-spacing: 0.5px;
+
+  &:hover,
+  &:focus {
+    color: #ccc;
+  }
+
+  &:active {
+    color: #999;
+  }
+}
+
+// Sign Up - style particulier
+.navbar__link--signup {
+  font-weight: $font-weight-normal;
+  text-transform: none;
+  
+  &::first-letter {
+    text-transform: uppercase;
+  }
+}
+
+// Bouton Sign in
+.navbar__link-button {
+  @include link-reset;
+  background-color: #ffd700;
+  color: #000;
+  padding: $spacing-sm $spacing-lg;
+  border-radius: 10px;
+  font-weight: $font-weight-medium;
+  font-size: $font-size-small;
+  text-transform: uppercase;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  @include transition(all);
+  display: inline-block;
+  cursor: pointer;
+
+  &:hover,
+  &:focus {
+    background-color: #ffed4e;
+    color: #000;
+    transform: translateY(-2px);
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+
+  &:active {
+    background-color: #ffc700;
+    transform: translateY(0);
+  }
+}

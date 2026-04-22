@@ -1,0 +1,21 @@
+// ============================================
+// MAIN CONTENT
+// ============================================
+
+main {
+  display: flex;
+  flex-direction: column;
+
+  section {
+    &:not(.hero) {
+      @include container;
+      padding-top: $spacing-xl;
+      padding-bottom: $spacing-xl;
+
+      @include respond-to('md') {
+        padding-top: $spacing-xxl;
+        padding-bottom: $spacing-xxl;
+      }
+    }
+  }
+}
